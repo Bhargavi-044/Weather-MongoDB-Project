@@ -1,0 +1,14 @@
+{
+  "name": "weather-mongodb",
+  "version": "1.0.0",
+  "description": "MongoDB project to store weather readings and run aggregation queries",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "seed": "node src/index.js --seed"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "mongodb": "^6.3.0"
+  }
+}
